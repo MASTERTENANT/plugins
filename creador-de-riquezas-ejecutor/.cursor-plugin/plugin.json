@@ -1,0 +1,6 @@
+cd plugins
+git switch main
+git pull --ff-only origin main
+git switch -c feat/creador-de-riquezas-ejecutor
+mkdir -p creador-de-riquezas-ejecutor/{.cursor-plugin,skills/creador-de-riquezas-ejecutor,rules,agents,assets}
+touch creador-de-riquezas-ejecutor/assets/.gitkeep
